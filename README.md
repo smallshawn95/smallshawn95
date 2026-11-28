@@ -84,24 +84,27 @@ Sunday                   102 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      0 hrs 34 mins       ███████████████████████░░   92.43 % 
-YAML                     0 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+Bash                     0 hrs 29 mins       ████████████████░░░░░░░░░   63.99 % 
+Python                   0 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Unknown                  0 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+YAML                     0 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-Vscode                   0 hrs 36 mins       █████████████████████████   98.64 % 
-Opencode-cli             0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Claude                   0 hrs 28 mins       ███████████████░░░░░░░░░░   61.34 % 
+Vscode                   0 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   37.55 % 
+Opencode-cli             0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 
 🐱‍💻 Projects: 
-htdocs                   0 hrs 34 mins       ███████████████████████░░   92.43 % 
-homelab                  0 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+homelab                  0 hrs 37 mins       ████████████████████░░░░░   81.50 % 
+shaojiji                 0 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
 
 💻 Operating System: 
-Windows                  0 hrs 34 mins       ███████████████████████░░   92.43 % 
-Linux                    0 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+Linux                    0 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 27/11/2026 23:54:45 UTC
+ Last Updated on 28/11/2026 22:23:16 UTC
 <!--END_SECTION:waka-->
 
 <!--
