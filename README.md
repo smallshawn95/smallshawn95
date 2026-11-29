@@ -60,21 +60,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-🌆 Daytime                250 commits         ███████░░░░░░░░░░░░░░░░░░   29.62 % 
-🌃 Evening                337 commits         ██████████░░░░░░░░░░░░░░░   39.93 % 
-🌙 Night                  145 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+🌆 Daytime                249 commits         ███████░░░░░░░░░░░░░░░░░░   29.36 % 
+🌃 Evening                339 commits         ██████████░░░░░░░░░░░░░░░   39.98 % 
+🌙 Night                  148 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   162 commits         █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.48 % 
-Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.51 % 
-Thursday                 106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-Friday                   55 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
-Sunday                   102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Monday                   165 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
+Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
+Thursday                 106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
 ```
 
 
@@ -84,27 +84,28 @@ Sunday                   102 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Bash                     0 hrs 29 mins       ████████████████░░░░░░░░░   63.99 % 
-Python                   0 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
-Unknown                  0 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
-YAML                     0 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
-Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Python                   0 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   38.97 % 
+Bash                     0 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.03 % 
+Unknown                  0 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+YAML                     0 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-Claude                   0 hrs 28 mins       ███████████████░░░░░░░░░░   61.34 % 
-Vscode                   0 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   37.55 % 
-Opencode-cli             0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Claude                   1 hrs 13 mins       ████████████████████░░░░░   78.98 % 
+Vscode                   0 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
 
 🐱‍💻 Projects: 
-homelab                  0 hrs 37 mins       ████████████████████░░░░░   81.50 % 
-shaojiji                 0 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+homelab                  1 hrs 24 mins       ███████████████████████░░   91.00 % 
+shaojiji                 0 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    0 hrs 45 mins       █████████████████████████   100.00 % 
+Linux                    1 hrs 33 mins       █████████████████████████   100.00 % 
+Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 28/11/2026 22:23:16 UTC
+ Last Updated on 29/11/2026 22:28:44 UTC
 <!--END_SECTION:waka-->
 
 <!--
