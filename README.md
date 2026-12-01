@@ -60,21 +60,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-🌆 Daytime                249 commits         ███████░░░░░░░░░░░░░░░░░░   29.36 % 
-🌃 Evening                339 commits         ██████████░░░░░░░░░░░░░░░   39.98 % 
-🌙 Night                  148 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
+🌆 Daytime                249 commits         ███████░░░░░░░░░░░░░░░░░░   29.33 % 
+🌃 Evening                340 commits         ██████████░░░░░░░░░░░░░░░   40.05 % 
+🌙 Night                  148 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   165 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
-Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
-Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-Thursday                 106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
-Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
-Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
+Monday                   166 commits         █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
+Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
+Thursday                 106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
+Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
+Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
 ```
 
 
@@ -84,28 +84,28 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   0 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   38.97 % 
-Bash                     0 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.03 % 
-Unknown                  0 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
-YAML                     0 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Bash                     0 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   28.13 % 
+YAML                     0 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.89 % 
+Python                   0 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
+Unknown                  0 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
+Markdown                 0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 🔥 Editors: 
-Claude                   1 hrs 13 mins       ████████████████████░░░░░   78.98 % 
-Vscode                   0 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
+Claude                   1 hrs 33 mins       ██████████████░░░░░░░░░░░   57.84 % 
+Vscode                   1 hrs 8 mins        ███████████░░░░░░░░░░░░░░   42.16 % 
 
 🐱‍💻 Projects: 
-homelab                  1 hrs 24 mins       ███████████████████████░░   91.00 % 
-shaojiji                 0 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+homelab                  2 hrs 33 mins       ████████████████████████░   94.82 % 
+shaojiji                 0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    1 hrs 33 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 41 mins       █████████████████████████   100.00 % 
 Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 29/11/2026 22:28:44 UTC
+ Last Updated on 01/12/2026 06:25:09 UTC
 <!--END_SECTION:waka-->
 
 <!--
