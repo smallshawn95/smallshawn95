@@ -84,28 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Bash                     0 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   28.13 % 
-YAML                     0 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.89 % 
-Python                   0 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
-Unknown                  0 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
-Markdown                 0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Bash                     1 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.07 % 
+Python                   1 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   27.06 % 
+YAML                     1 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
+Unknown                  0 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
+Markdown                 0 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 
 🔥 Editors: 
-Claude                   1 hrs 33 mins       ██████████████░░░░░░░░░░░   57.84 % 
-Vscode                   1 hrs 8 mins        ███████████░░░░░░░░░░░░░░   42.16 % 
+Claude                   2 hrs 6 mins        █████████████░░░░░░░░░░░░   50.30 % 
+Vscode                   2 hrs 4 mins        ████████████░░░░░░░░░░░░░   49.70 % 
 
 🐱‍💻 Projects: 
-homelab                  2 hrs 33 mins       ████████████████████████░   94.82 % 
-shaojiji                 0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
-unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+homelab                  3 hrs 40 mins       ██████████████████████░░░   88.13 % 
+peach-app                0 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+shaojiji                 0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+smallshawn95             0 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+peach                    0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 Operating System: 
-Linux                    2 hrs 41 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 10 mins       █████████████████████████   100.00 % 
 Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 01/12/2026 06:25:09 UTC
+ Last Updated on 02/12/2026 13:33:18 UTC
 <!--END_SECTION:waka-->
 
 <!--
