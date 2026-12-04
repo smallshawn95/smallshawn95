@@ -60,21 +60,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-🌆 Daytime                249 commits         ███████░░░░░░░░░░░░░░░░░░   29.33 % 
-🌃 Evening                340 commits         ██████████░░░░░░░░░░░░░░░   40.05 % 
-🌙 Night                  148 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
+🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
+🌆 Daytime                257 commits         ███████░░░░░░░░░░░░░░░░░░   29.95 % 
+🌃 Evening                341 commits         ██████████░░░░░░░░░░░░░░░   39.74 % 
+🌙 Night                  148 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   166 commits         █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
-Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
-Thursday                 106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
-Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
+Monday                   166 commits         █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+Tuesday                  156 commits         █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+Wednesday                190 commits         ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+Thursday                 110 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
+Friday                   59 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
+Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
+Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
 ```
 
 
@@ -84,30 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   2 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.90 % 
-Markdown                 2 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
-Bash                     1 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-YAML                     1 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
-Unknown                  1 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+Python                   3 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   36.37 % 
+Markdown                 2 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.78 % 
+Bash                     1 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
+YAML                     1 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Unknown                  0 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
 
 🔥 Editors: 
-Claude                   6 hrs 16 mins       ████████████████░░░░░░░░░   63.89 % 
-Vscode                   3 hrs 32 mins       █████████░░░░░░░░░░░░░░░░   36.11 % 
+Vscode                   5 hrs 19 mins       █████████████░░░░░░░░░░░░   51.29 % 
+Claude                   5 hrs 3 mins        ████████████░░░░░░░░░░░░░   48.71 % 
 
 🐱‍💻 Projects: 
-homelab                  3 hrs 47 mins       ██████████░░░░░░░░░░░░░░░   38.66 % 
-api-hub                  1 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-LogoMemory               0 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
-iOS隨機App                 0 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
-IOT期末專題                  0 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+homelab                  3 hrs 47 mins       █████████░░░░░░░░░░░░░░░░   36.57 % 
+api-hub                  3 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   32.19 % 
+iOS隨機App                 0 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
+IOT期末專題                  0 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+TelegramChatList         0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
 
 💻 Operating System: 
-Linux                    5 hrs 50 mins       ███████████████░░░░░░░░░░   59.54 % 
-Windows                  3 hrs 58 mins       ██████████░░░░░░░░░░░░░░░   40.46 % 
+Linux                    7 hrs 45 mins       ███████████████████░░░░░░   74.78 % 
+Windows                  2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   25.22 % 
 ```
 
 
- Last Updated on 03/12/2026 17:48:17 UTC
+ Last Updated on 04/12/2026 22:59:48 UTC
 <!--END_SECTION:waka-->
 
 <!--
