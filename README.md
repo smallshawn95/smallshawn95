@@ -84,30 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   3 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   36.37 % 
-Markdown                 2 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.78 % 
-Bash                     1 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-YAML                     1 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Unknown                  0 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+Python                   3 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   37.22 % 
+Markdown                 2 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+YAML                     1 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Bash                     0 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 % 
+Unknown                  0 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
 
 🔥 Editors: 
-Vscode                   5 hrs 19 mins       █████████████░░░░░░░░░░░░   51.29 % 
-Claude                   5 hrs 3 mins        ████████████░░░░░░░░░░░░░   48.71 % 
+Vscode                   5 hrs 0 mins        █████████████░░░░░░░░░░░░   52.17 % 
+Claude                   4 hrs 35 mins       ████████████░░░░░░░░░░░░░   47.83 % 
 
 🐱‍💻 Projects: 
-homelab                  3 hrs 47 mins       █████████░░░░░░░░░░░░░░░░   36.57 % 
-api-hub                  3 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   32.19 % 
-iOS隨機App                 0 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
-IOT期末專題                  0 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-TelegramChatList         0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
+api-hub                  3 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   34.15 % 
+homelab                  3 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   33.54 % 
+iOS隨機App                 0 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
+IOT期末專題                  0 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+TelegramChatList         0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
 
 💻 Operating System: 
-Linux                    7 hrs 45 mins       ███████████████████░░░░░░   74.78 % 
-Windows                  2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   25.22 % 
+Linux                    6 hrs 58 mins       ██████████████████░░░░░░░   72.75 % 
+Windows                  2 hrs 37 mins       ███████░░░░░░░░░░░░░░░░░░   27.25 % 
 ```
 
 
- Last Updated on 04/12/2026 22:59:48 UTC
+ Last Updated on 05/12/2026 22:36:01 UTC
 <!--END_SECTION:waka-->
 
 <!--
