@@ -84,30 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   3 hrs 6 mins        ███████████░░░░░░░░░░░░░░   44.00 % 
-YAML                     1 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-Bash                     0 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
-Markdown                 0 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-Unknown                  0 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+Python                   3 hrs 3 mins        ███████████████░░░░░░░░░░   59.41 % 
+Bash                     0 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+YAML                     0 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+Unknown                  0 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Text                     0 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 
 🔥 Editors: 
-Vscode                   4 hrs 56 mins       █████████████████░░░░░░░░   69.81 % 
-Claude                   2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.19 % 
+Vscode                   4 hrs 0 mins        ███████████████████░░░░░░   77.80 % 
+Claude                   1 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
 
 🐱‍💻 Projects: 
-api-hub                  3 hrs 16 mins       ████████████░░░░░░░░░░░░░   46.37 % 
-homelab                  2 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
-IOT期末專題                  0 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-peach-app                0 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
-HelloWorld_3D            0 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+api-hub                  3 hrs 16 mins       ████████████████░░░░░░░░░   63.54 % 
+homelab                  1 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   21.98 % 
+peach-app                0 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+HelloWorld_3D            0 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+shaojiji                 0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 
 💻 Operating System: 
-Linux                    6 hrs 9 mins        ██████████████████████░░░   87.02 % 
-Windows                  0 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+Linux                    4 hrs 53 mins       ████████████████████████░   94.94 % 
+Windows                  0 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 ```
 
 
- Last Updated on 06/12/2026 22:38:34 UTC
+ Last Updated on 08/12/2026 04:48:07 UTC
 <!--END_SECTION:waka-->
 
 <!--
