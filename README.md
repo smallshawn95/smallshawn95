@@ -84,29 +84,25 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   1 hrs 53 mins       █████████████████████░░░░   82.87 % 
-Unknown                  0 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
-Html                     0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-Markdown                 0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
-Text                     0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Python                   1 hrs 16 mins       █████████████████████████   99.87 % 
+Text                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+PHP                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Vscode                   2 hrs 5 mins        ███████████████████████░░   91.97 % 
-Claude                   0 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Vscode                   1 hrs 11 mins       ███████████████████████░░   93.04 % 
+Claude                   0 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
 
 🐱‍💻 Projects: 
-api-hub                  2 hrs 13 mins       █████████████████████████   98.03 % 
-IOT期末專題                  0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+api-hub                  1 hrs 16 mins       █████████████████████████   100.00 % 
 unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-shaojiji                 0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 13 mins       █████████████████████████   98.03 % 
-Windows                  0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Linux                    1 hrs 16 mins       █████████████████████████   100.00 % 
+Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 10/12/2026 06:05:13 UTC
+ Last Updated on 11/12/2026 07:55:48 UTC
 <!--END_SECTION:waka-->
 
 <!--
