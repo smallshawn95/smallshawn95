@@ -84,25 +84,20 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   1 hrs 16 mins       █████████████████████████   99.87 % 
-Text                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 PHP                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Vscode                   1 hrs 11 mins       ███████████████████████░░   93.04 % 
-Claude                   0 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+Vscode                   0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-api-hub                  1 hrs 16 mins       █████████████████████████   100.00 % 
 unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    1 hrs 16 mins       █████████████████████████   100.00 % 
 Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 11/12/2026 07:55:48 UTC
+ Last Updated on 12/12/2026 08:01:29 UTC
 <!--END_SECTION:waka-->
 
 <!--
