@@ -84,20 +84,28 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+YAML                     0 hrs 36 mins       ████████████████░░░░░░░░░   62.05 % 
+TSX                      0 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   27.99 % 
+Java properties          0 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
+Python                   0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Json                     0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 🔥 Editors: 
-Vscode                   0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 hrs 41 mins       █████████████████░░░░░░░░   69.93 % 
+Claude                   0 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
 
 🐱‍💻 Projects: 
+minecraft-servers        0 hrs 41 mins       █████████████████░░░░░░░░   69.93 % 
+peach-app                0 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
 unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
+Linux                    0 hrs 58 mins       █████████████████████████   100.00 % 
 Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 12/12/2026 08:01:29 UTC
+ Last Updated on 13/12/2026 06:13:42 UTC
 <!--END_SECTION:waka-->
 
 <!--
