@@ -84,28 +84,28 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-YAML                     0 hrs 36 mins       ████████████████░░░░░░░░░   62.05 % 
-TSX                      0 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   27.99 % 
-Java properties          0 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Python                   0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
-Json                     0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+YAML                     0 hrs 43 mins       ██████████████░░░░░░░░░░░   54.24 % 
+TSX                      0 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
+Java properties          0 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
+Unknown                  0 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+Text                     0 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 
 🔥 Editors: 
-Vscode                   0 hrs 41 mins       █████████████████░░░░░░░░   69.93 % 
-Claude                   0 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
+Vscode                   1 hrs 2 mins        ████████████████████░░░░░   78.12 % 
+Claude                   0 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
 
 🐱‍💻 Projects: 
-minecraft-servers        0 hrs 41 mins       █████████████████░░░░░░░░   69.93 % 
-peach-app                0 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
+minecraft-servers        1 hrs 2 mins        ████████████████████░░░░░   78.12 % 
+peach-app                0 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
 unknown                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    0 hrs 58 mins       █████████████████████████   100.00 % 
+Linux                    1 hrs 20 mins       █████████████████████████   100.00 % 
 Windows                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 
- Last Updated on 13/12/2026 06:13:42 UTC
+ Last Updated on 14/12/2026 06:02:47 UTC
 <!--END_SECTION:waka-->
 
 <!--
