@@ -84,30 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-YAML                     0 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-C#                       0 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
-PHP                      0 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
-Swift                    0 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-Unknown                  0 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+C#                       0 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   26.70 % 
+PHP                      0 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+Swift                    0 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Unknown                  0 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Python                   0 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
 
 🔥 Editors: 
-Claude                   1 hrs 56 mins       ███████████████░░░░░░░░░░   59.13 % 
-Vscode                   1 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   40.87 % 
+Claude                   1 hrs 56 mins       ███████████████████░░░░░░   74.48 % 
+Vscode                   0 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   25.52 % 
 
 🐱‍💻 Projects: 
-minecraft-servers        1 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.56 % 
-HelloWorld_3D            0 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
-steam                    0 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
-iOS期末專題                  0 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
-Game                     0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+HelloWorld_3D            0 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   28.03 % 
+steam                    0 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
+iOS期末專題                  0 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   18.98 % 
+minecraft-servers        0 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
+Game                     0 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
 
 💻 Operating System: 
-Windows                  2 hrs 13 mins       █████████████████░░░░░░░░   67.45 % 
-Linux                    1 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.55 % 
+Windows                  2 hrs 13 mins       █████████████████████░░░░   84.97 % 
+Linux                    0 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
 ```
 
 
- Last Updated on 18/12/2026 20:19:04 UTC
+ Last Updated on 19/12/2026 19:31:21 UTC
 <!--END_SECTION:waka-->
 
 <!--
