@@ -84,30 +84,30 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Swift                    0 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   31.39 % 
-PHP                      0 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.71 % 
-Text                     0 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-Html                     0 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
-Unknown                  0 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Swift                    0 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   32.90 % 
+PHP                      0 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
+Text                     0 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Html                     0 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Unknown                  0 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
 
 🔥 Editors: 
-Claude                   0 hrs 46 mins       ███████████████████░░░░░░   74.40 % 
-Vscode                   0 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   25.60 % 
+Claude                   0 hrs 43 mins       ██████████████████░░░░░░░   73.17 % 
+Vscode                   0 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   26.83 % 
 
 🐱‍💻 Projects: 
-iOS期末專題                  0 hrs 30 mins       ████████████░░░░░░░░░░░░░   47.61 % 
-steam                    0 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   35.01 % 
-smart-insole             0 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
-系統與網路管理                  0 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
-iot-final-project        0 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+iOS期末專題                  0 hrs 30 mins       ████████████░░░░░░░░░░░░░   49.90 % 
+steam                    0 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   36.70 % 
+smart-insole             0 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
+iot-final-project        0 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+資料庫系統期末專案                0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 💻 Operating System: 
-Windows                  0 hrs 44 mins       ██████████████████░░░░░░░   70.86 % 
-Linux                    0 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   29.14 % 
+Windows                  0 hrs 41 mins       █████████████████░░░░░░░░   69.46 % 
+Linux                    0 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   30.54 % 
 ```
 
 
- Last Updated on 22/12/2026 21:15:27 UTC
+ Last Updated on 23/12/2026 21:03:40 UTC
 <!--END_SECTION:waka-->
 
 <!--
