@@ -99,7 +99,6 @@ steam                    0 hrs 22 mins       ███████████�
 smart-insole             0 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
 iot-final-project        0 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
 資料庫系統期末專案                0 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
-iOS期末專題                  0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
 Linux                    0 hrs 18 mins       ███████████████░░░░░░░░░░   60.96 % 
@@ -107,7 +106,7 @@ Windows                  0 hrs 12 mins       ██████████░�
 ```
 
 
- Last Updated on 24/12/2026 21:01:27 UTC
+ Last Updated on 25/12/2026 21:06:42 UTC
 <!--END_SECTION:waka-->
 
 <!--
