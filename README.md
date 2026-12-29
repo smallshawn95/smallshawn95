@@ -60,21 +60,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
-🌆 Daytime                308 commits         ████████░░░░░░░░░░░░░░░░░   32.63 % 
-🌃 Evening                375 commits         ██████████░░░░░░░░░░░░░░░   39.72 % 
-🌙 Night                  149 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
+🌞 Morning                112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+🌆 Daytime                359 commits         █████████░░░░░░░░░░░░░░░░   34.16 % 
+🌃 Evening                425 commits         ██████████░░░░░░░░░░░░░░░   40.44 % 
+🌙 Night                  155 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   166 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
-Tuesday                  158 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
-Wednesday                191 commits         █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
-Thursday                 193 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-Friday                   59 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-Sunday                   104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
+Monday                   166 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Tuesday                  176 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+Wednesday                197 commits         █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
+Thursday                 276 commits         ███████░░░░░░░░░░░░░░░░░░   26.26 % 
+Friday                   59 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+Saturday                 73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Sunday                   104 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
 ```
 
 
@@ -84,23 +84,20 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Text                     0 hrs 12 mins       █████████████████████░░░░   84.79 % 
-PHP                      0 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-Markdown                 0 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
-SQL                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Vscode                   0 hrs 15 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-steam                    0 hrs 15 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    0 hrs 15 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 29/12/2026 00:26:37 UTC
+ Last Updated on 29/12/2026 22:01:33 UTC
 <!--END_SECTION:waka-->
 
 <!--
