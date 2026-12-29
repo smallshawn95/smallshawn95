@@ -84,29 +84,23 @@ Sunday                   104 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      0 hrs 13 mins       ███████████░░░░░░░░░░░░░░   45.42 % 
-Text                     0 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   28.52 % 
-Html                     0 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-Markdown                 0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-SQL                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Text                     0 hrs 12 mins       █████████████████████░░░░   84.79 % 
+PHP                      0 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
+Markdown                 0 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+SQL                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Vscode                   0 hrs 16 mins       █████████████░░░░░░░░░░░░   53.56 % 
-Claude                   0 hrs 14 mins       ████████████░░░░░░░░░░░░░   46.44 % 
+Vscode                   0 hrs 15 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-steam                    0 hrs 22 mins       ██████████████████░░░░░░░   73.25 % 
-smart-insole             0 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
-iot-final-project        0 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
-資料庫系統期末專案                0 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+steam                    0 hrs 15 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    0 hrs 18 mins       ███████████████░░░░░░░░░░   60.96 % 
-Windows                  0 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   39.04 % 
+Linux                    0 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 27/12/2026 20:21:16 UTC
+ Last Updated on 29/12/2026 00:26:37 UTC
 <!--END_SECTION:waka-->
 
 <!--
