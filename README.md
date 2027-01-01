@@ -84,20 +84,29 @@ Sunday                   104 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 0 hrs 47 mins       ████████████░░░░░░░░░░░░░   46.41 % 
+Unknown                  0 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   26.92 % 
+Swift                    0 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+YAML                     0 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
+Python                   0 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude                   1 hrs 41 mins       █████████████████████████   98.86 % 
+Vscode                   0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+iOS期末專題                  1 hrs 11 mins       █████████████████░░░░░░░░   69.81 % 
+scratch-2026-12-29-8e70490 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+scratch-2026-12-28-249d920 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
+homelab                  0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  1 hrs 41 mins       █████████████████████████   98.86 % 
+Linux                    0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 ```
 
 
- Last Updated on 31/12/2026 21:43:39 UTC
+ Last Updated on 01/01/2027 21:58:14 UTC
 <!--END_SECTION:waka-->
 
 <!--
